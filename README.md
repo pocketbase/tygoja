@@ -1,3 +1,7 @@
+**⚠️ The repo has moved to https://ganigeorgiev.com/pocketbase/tygoja.**
+
+---
+
 (EXP) tygoja
 [![GoDoc](https://godoc.org/github.com/pocketbase/tygoja?status.svg)](https://pkg.go.dev/github.com/pocketbase/tygoja)
 ======================================================================
